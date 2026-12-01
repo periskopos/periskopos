@@ -49,7 +49,7 @@
   "devDependencies": {
     "@fontsource-variable/geist": "^5.3.0",
     "@fontsource-variable/geist-mono": "^5.3.0",
-    "@types/node": "^24.19.2",
+    "@types/node": "^24.19.4",
     "@types/three": "^0.187.0",
     "deno": "^2.9.6",
     "electron": "^45.5.0",
@@ -57,7 +57,7 @@
     "happy-dom": "^21.0.4",
     "three": "^0.187.0",
     "typescript": "^7.0.2",
-    "vite": "^8.3.5"
+    "vite": "^8.4.0"
   },
   "allowScripts": {
     "deno": true,
