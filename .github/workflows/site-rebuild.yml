@@ -6,9 +6,8 @@ name: Rebuild periskopos.com
 # the site's deploy hook URL (Cloudflare → Workers & Pages → periskopos-com →
 # Settings → Builds → Deploy Hooks); without it the job is skipped.
 
+# Manual-only (2026-12-05): GitHub Actions is not used to run this automatically; start it from the Actions tab or run the equivalent on the PC.
 on:
-  release:
-    types: [published]
   workflow_dispatch:
 
 permissions: {}

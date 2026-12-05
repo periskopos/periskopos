@@ -13,13 +13,8 @@ name: Checks
 # Actions are pinned to a commit (the version is in the comment beside it);
 # Dependabot moves both together.
 
+# Manual-only (2026-12-05): GitHub Actions is not used for checks; run the repo's check script on the PC before a push.
 on:
-  push:
-    branches: [main]
-    # Words and pictures only: nothing for the checks to look at.
-    paths-ignore: ["**.md", "docs/**", ".github/assets/**", "LICENSE", "NOTICE"]
-  pull_request:
-    paths-ignore: ["**.md", "docs/**", ".github/assets/**", "LICENSE", "NOTICE"]
   workflow_dispatch:
 
 # A newer push makes an older run of the same branch pointless.

@@ -30,8 +30,8 @@ npm run check
 ```
 
 That's the type check, every test (`node --test`), and the web build. A pull
-request should keep it green and add tests for what it changes. CI runs the
-same on Windows and Linux.
+request should keep it green and add tests for what it changes. Run it on
+your PC before pushing (the GitHub checks are manual-only since 2026-12-05).
 
 Tests never call a real provider: each integration's test fakes its API (see
 any `test/*.test.ts`). Use the made-up apps Star-Map and Moon-Base, on the
