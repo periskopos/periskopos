@@ -316,7 +316,7 @@ function installApplicationMenu(dataDir: string): void {
   app.setAboutPanelOptions({
     applicationName: "Periskopos",
     applicationVersion: VERSION,
-    copyright: "Copyright 2026 Daniel Noam Tuby · Apache License 2.0",
+    copyright: "Copyright 2026 Studio Tuby · Apache License 2.0",
   });
   const run = (command: MenuCommand): void => {
     switch (command) {

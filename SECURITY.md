@@ -8,7 +8,7 @@ reports are taken seriously and answered quickly.
 **Please don't open a public issue.** Report it privately through GitHub:
 **Security → Report a vulnerability** on this repository
 ([private vulnerability reporting](https://docs.github.com/en/code-security/security-advisories/guidance-on-reporting-and-writing-information-about-vulnerabilities/privately-reporting-a-security-vulnerability)). If you
-can't use that, email hello@periskopos.com.
+can't use that, email hello@studiotuby.com.
 
 Include what you found, how to reproduce it, and what an attacker could do
 with it. You'll get an answer within a few days, and a fix or a plan within

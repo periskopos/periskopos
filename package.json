@@ -64,7 +64,7 @@
     "electron": true
   },
   "main": "desktop/main.ts",
-  "author": "Daniel Noam Tuby <hello@periskopos.com>",
+  "author": "Studio Tuby <hello@studiotuby.com> (https://studiotuby.com)",
   "license": "Apache-2.0",
   "repository": "github:periskopos/periskopos",
   "build": {

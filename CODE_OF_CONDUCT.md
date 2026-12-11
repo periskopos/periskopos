@@ -9,5 +9,5 @@ lives.
 
 To report behaviour that breaks this, use **Security → Report a
 vulnerability** on this repository (it reaches the maintainers privately),
-or email hello@periskopos.com. Reports are handled in
+or email hello@studiotuby.com. Reports are handled in
 confidence.
